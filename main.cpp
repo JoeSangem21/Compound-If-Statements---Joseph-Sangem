@@ -41,9 +41,11 @@ int main() {
     cout << "Enter your password: " << endl;
     cin >> password;
 
-    if(username == "admin" && password == 1234) {
+    if(username == "admin") {
+      if(password == 1234) {
         cout << "Access granted." << endl;
         
+    }
     }
 
     else {
@@ -62,4 +64,5 @@ int main() {
     else {
         cout << "Sorry you do not get a free pass at the arcade. " << endl;
     }
+
 }
